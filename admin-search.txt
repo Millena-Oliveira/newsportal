@@ -1,0 +1,2798 @@
+﻿
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 10
+Line       : if(isset($_POST['update']))
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 12
+Line       : $pagetype='aboutus';
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 13
+Line       : $pagetitle=$_POST['pagetitle'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 14
+Line       : $pagedetails=addslashes($_POST['pagedescription']);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 16
+Line       : $query=mysqli_query($con,"update tblpages set PageTitle='$pagetitle',Description='$pagedetails' where PageName='$pagetype' ");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 32
+Line       :         <meta name="description" content="A fully featured admin theme which can be used to build CRM, CMS, etc.">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 37
+Line       :         <!-- App title -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 38
+Line       :         <title>Newsportal | Página Sobre Nós</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 55
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 66
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 80
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 88
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 89
+Line       :                                     <h4 class="page-title">Página Sobre Nós</h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 124
+Line       : $pagetype='aboutus';
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 125
+Line       : $query=mysqli_query($con,"select PageTitle,Description from tblpages where PageName='$pagetype'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 135
+Line       :                                         <form name="aboutus" method="post">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 138
+Line       : <input type="text" class="form-control" id="pagetitle" name="pagetitle" value="<?php echo htmlentities($row['PageTitle'])?>"  required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 150
+Line       : <h4 class="m-b-30 m-t-0 header-title"><b>Detalhes da página</b></h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 151
+Line       : <textarea class="summernote" name="pagedescription"  required><?php echo htmlentities($row['Description'])?></textarea>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 157
+Line       : <button type="submit" name="update" class="btn btn-success waves-effect waves-light">Atualizar e publicar</button>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 209
+Line       :         <!-- page specific js -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\aboutus.php
+LineNumber : 210
+Line       :         <script src="assets/pages/jquery.blog-add.init.js"></script>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-category.php
+LineNumber : 11
+Line       : if(isset($_POST['submit']))
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-category.php
+LineNumber : 13
+Line       : $category=$_POST['category'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-category.php
+LineNumber : 14
+Line       : $description=$_POST['description'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-category.php
+LineNumber : 16
+Line       : $query=mysqli_query($con,"insert into tblcategory(CategoryName,Description,Is_Active) values('$category','$description','$status')");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-category.php
+LineNumber : 34
+Line       :         <title>Newsportal | Adicionar Categoria</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-category.php
+LineNumber : 41
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-category.php
+LineNumber : 52
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-category.php
+LineNumber : 64
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-category.php
+LineNumber : 72
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-category.php
+LineNumber : 73
+Line       :                                     <h4 class="page-title">Adicionar categoria</h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-category.php
+LineNumber : 76
+Line       :                                             <a href="#">Administrador</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-category.php
+LineNumber : 95
+Line       :                                     <h4 class="m-t-0 header-title"><b>Adicionar categoria </b></h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-category.php
+LineNumber : 125
+Line       :                         					<form class="form-horizontal" name="category" method="post">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-category.php
+LineNumber : 129
+Line       : 	                                                    <input type="text" class="form-control" value="" name="category" required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-category.php
+LineNumber : 136
+Line       : 	                                                    <textarea class="form-control" rows="5" name="description" required></textarea>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-category.php
+LineNumber : 144
+Line       :                                                 <button type="submit" class="btn btn-custom waves-effect waves-light btn-md" name="submit">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 11
+Line       : // For adding post  
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 12
+Line       : if(isset($_POST['submit']))
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 14
+Line       : $posttitle=$_POST['posttitle'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 15
+Line       : $catid=$_POST['category'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 16
+Line       : $subcatid=$_POST['subcategory'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 17
+Line       : $postdetails=addslashes($_POST['postdescription']);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 18
+Line       : $postedby=$_SESSION['login'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 19
+Line       : $arr = explode(" ",$posttitle);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 21
+Line       : $imgfile=$_FILES["postimage"]["name"];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 26
+Line       : // Validation for allowed extensions .in_array() function searches an array for a specific value.
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 36
+Line       : move_uploaded_file($_FILES["postimage"]["tmp_name"],"postimages/".$imgnewfile);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 39
+Line       : $query=mysqli_query($con,"insert into tblposts(PostTitle,CategoryId,SubCategoryId,PostDetails,PostUrl,Is_Active,PostImage,postedBy) values('$posttitle','$catid','$subcatid','$postdetails','$url','$status','$imgnewfile','$postedby')");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 42
+Line       : $msg="Post successfully added ";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 56
+Line       :         <meta name="description" content="A fully featured admin theme which can be used to build CRM, CMS, etc.">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 61
+Line       :         <!-- App title -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 62
+Line       :         <title>Newsportal | Add Post</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 79
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 87
+Line       :   type: "POST",
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 88
+Line       :   url: "get_subcategory.php",
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 91
+Line       :     $("#subcategory").html(data);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 101
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 115
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 123
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 124
+Line       :                                     <h4 class="page-title">Add Post </h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 127
+Line       :                                             <a href="#">Post</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 130
+Line       :                                             <a href="#">Add Post </a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 133
+Line       :                                             Add Post
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 147
+Line       : <strong>Well done!</strong> <?php echo htmlentities($msg);?>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 154
+Line       : <strong>Oh snap!</strong> <?php echo htmlentities($error);?></div>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 166
+Line       : <form name="addpost" method="post" enctype="multipart/form-data">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 168
+Line       : <label for="exampleInputEmail1">Post Title</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 169
+Line       : <input type="text" class="form-control" id="posttitle" name="posttitle" placeholder="Enter title" required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 175
+Line       : <label for="exampleInputEmail1">Category</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 176
+Line       : <select class="form-control" name="category" id="category" onChange="getSubCat(this.value);" required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 177
+Line       : <option value="">Select Category </option>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 180
+Line       : $ret=mysqli_query($con,"select id,CategoryName from  tblcategory where Is_Active=1");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 184
+Line       : <option value="<?php echo htmlentities($result['id']);?>"><?php echo htmlentities($result['CategoryName']);?></option>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 191
+Line       : <label for="exampleInputEmail1">Sub Category</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 192
+Line       : <select class="form-control" name="subcategory" id="subcategory" required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 201
+Line       : <h4 class="m-b-30 m-t-0 header-title"><b>Post Details</b></h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 202
+Line       : <textarea class="summernote" name="postdescription" required></textarea>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 211
+Line       : <h4 class="m-b-30 m-t-0 header-title"><b>Feature Image</b></h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 212
+Line       : <input type="file" class="form-control" id="postimage" name="postimage"  required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 218
+Line       : <button type="submit" name="submit" class="btn btn-success waves-effect waves-light">Save and Post</button>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 270
+Line       :         <!-- page specific js -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-post.php
+LineNumber : 271
+Line       :         <script src="assets/pages/jquery.blog-add.init.js"></script>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 11
+Line       : // Code for Add New Sub Admi
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 12
+Line       : if(isset($_POST['submit'])){
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 13
+Line       : $username=$_POST['sadminusername'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 14
+Line       : $email=$_POST['emailid'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 15
+Line       : $password=md5($_POST['pwd']);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 17
+Line       : $query=mysqli_query($con,"insert into tbladmin(AdminUserName,AdminEmailId,AdminPassword,userType ) values('$username','$email','$password','$usertype')");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 19
+Line       : echo "<script>alert('Sub-admin details added successfully.');</script>";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 20
+Line       : echo "<script type='text/javascript'> document.location = 'add-subadmins; </script>";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 33
+Line       :         <title>Newsportal | Add Subadmin</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 40
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 50
+Line       : data:'username='+$("#sadminusername").val(),
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 51
+Line       : type: "POST",
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 65
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 77
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 85
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 86
+Line       :                                     <h4 class="page-title">Add Subadmin</h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 89
+Line       :                                             <a href="#">Admin</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 92
+Line       :                                             <a href="#">Subadmin </a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 95
+Line       :                                             Add Subadmin
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 108
+Line       :                                     <h4 class="m-t-0 header-title"><b>Add Subadmin </b></h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 121
+Line       : <form class="form-horizontal" name="addsuadmin" method="post">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 124
+Line       :                <input type="text" placeholder="Enter Sub-Admin Username"  name="sadminusername" id="sadminusername" class="form-control" pattern="^[a-zA-Z][a-zA-Z0-9-_.]{5,12}$" title="Username must be alphanumeric 6 to 12 chars" onBlur="checkAvailability()"  required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 135
+Line       :      <label for="password">Password</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 136
+Line       :       <input type="password" class="form-control" id="pwd" name="pwd" placeholder="Enter password" required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 142
+Line       :     <button type="submit" class="btn btn-custom waves-effect waves-light btn-md" id="submit" name="submit">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subadmins.php
+LineNumber : 143
+Line       :        Submit</button>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 10
+Line       : if(isset($_POST['submitsubcat']))
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 12
+Line       : $categoryid=$_POST['category'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 13
+Line       : $subcatname=$_POST['subcategory'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 14
+Line       : $subcatdescription=$_POST['sucatdescription'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 16
+Line       : $query=mysqli_query($con,"insert into tblsubcategory(CategoryId,Subcategory,SubCatDescription,Is_Active) values('$categoryid','$subcatname','$subcatdescription','$status')");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 19
+Line       : $msg="Sub-Category created ";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 34
+Line       :         <title>Newsportal | Add Sub Category</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 41
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 52
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 64
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 72
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 73
+Line       :                                     <h4 class="page-title">Add Sub-Category</h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 76
+Line       :                                             <a href="#">Admin</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 79
+Line       :                                             <a href="#">Category </a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 82
+Line       :                                             Add Sub-Category
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 95
+Line       :                                     <h4 class="m-t-0 header-title"><b>Add Sub-Category </b></h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 105
+Line       : <strong>Well done!</strong> <?php echo htmlentities($msg);?>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 112
+Line       : <strong>Oh snap!</strong> <?php echo htmlentities($error);?></div>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 125
+Line       :                         					<form class="form-horizontal" name="category" method="post">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 127
+Line       : 	                                                <label class="col-md-2 control-label">Category</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 129
+Line       : 	                                                  <select class="form-control" name="category" required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 130
+Line       :                                                    <option value="">Select Category </option>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 133
+Line       : $ret=mysqli_query($con,"select id,CategoryName from  tblcategory where Is_Active=1");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 137
+Line       : <option value="<?php echo htmlentities($result['id']);?>"><?php echo htmlentities($result['CategoryName']);?></option>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 148
+Line       :                                                     <label class="col-md-2 control-label">Sub-Category</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 150
+Line       :                                                         <input type="text" class="form-control" value="" name="subcategory" required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 160
+Line       : 	                                                <label class="col-md-2 control-label">Sub-Category Description</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 162
+Line       : 	                                                    <textarea class="form-control" rows="5" name="sucatdescription" required></textarea>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 170
+Line       :                                                 <button type="submit" class="btn btn-custom waves-effect waves-light btn-md" name="submitsubcat">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\add-subcategory.php
+LineNumber : 171
+Line       :                                                     Submit
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 10
+Line       : if(isset($_POST['update']))
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 13
+Line       : $imgfile=$_FILES["postimage"]["name"];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 18
+Line       : // Validation for allowed extensions .in_array() function searches an array for a specific value.
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 28
+Line       : move_uploaded_file($_FILES["postimage"]["tmp_name"],"postimages/".$imgnewfile);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 32
+Line       : $postid=intval($_GET['pid']);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 33
+Line       : $query=mysqli_query($con,"update tblposts set PostImage='$imgnewfile' where id='$postid'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 36
+Line       : $msg="Post Feature Image updated ";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 49
+Line       :         <meta name="description" content="A fully featured admin theme which can be used to build CRM, CMS, etc.">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 54
+Line       :         <!-- App title -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 55
+Line       :         <title>Newsportal | Add Post</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 72
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 80
+Line       :   type: "POST",
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 81
+Line       :   url: "get_subcategory.php",
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 84
+Line       :     $("#subcategory").html(data);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 94
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 108
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 116
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 117
+Line       :                                     <h4 class="page-title">Update Image </h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 120
+Line       :                                             <a href="#">Admin</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 123
+Line       :                                             <a href="#"> Posts </a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 126
+Line       :                                             <a href="#"> Edit Posts </a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 129
+Line       :                                            Update Image
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 143
+Line       : <strong>Well done!</strong> <?php echo htmlentities($msg);?>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 150
+Line       : <strong>Oh snap!</strong> <?php echo htmlentities($error);?></div>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 156
+Line       : <form name="addpost" method="post" enctype="multipart/form-data">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 158
+Line       : $postid=intval($_GET['pid']);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 159
+Line       : $query=mysqli_query($con,"select PostImage,PostTitle from tblposts where id='$postid' and Is_Active=1 ");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 167
+Line       :                                         <form name="addpost" method="post">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 169
+Line       : <label for="exampleInputEmail1">Post Title</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 170
+Line       : <input type="text" class="form-control" id="posttitle" value="<?php echo htmlentities($row['PostTitle']);?>" name="posttitle"  readonly>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 178
+Line       : <h4 class="m-b-30 m-t-0 header-title"><b>Current Post Image</b></h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 179
+Line       : <img src="postimages/<?php echo htmlentities($row['PostImage']);?>" width="300"/>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 190
+Line       : <h4 class="m-b-30 m-t-0 header-title"><b>New Feature Image</b></h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 191
+Line       : <input type="file" class="form-control" id="postimage" name="postimage"  required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 196
+Line       : <button type="submit" name="update" class="btn btn-success waves-effect waves-light">Update </button>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 247
+Line       :         <!-- page specific js -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-image.php
+LineNumber : 248
+Line       :         <script src="assets/pages/jquery.blog-add.init.js"></script>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 10
+Line       : if(isset($_POST['submit']))
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 12
+Line       : //Current Password hashing 
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 13
+Line       : $password=$_POST['password'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 15
+Line       : $hashedpass=password_hash($password, PASSWORD_BCRYPT, $options);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 16
+Line       : $adminid=$_SESSION['login'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 17
+Line       : // new password hashing 
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 18
+Line       : $newpassword=$_POST['newpassword'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 19
+Line       : $newhashedpass=password_hash($newpassword, PASSWORD_BCRYPT, $options);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 23
+Line       : $sql=mysqli_query($con,"SELECT AdminPassword FROM  tbladmin where AdminUserName='$adminid' || AdminEmailId='$adminid'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 27
+Line       :  $dbpassword=$num['AdminPassword'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 29
+Line       : if (password_verify($password, $dbpassword)) {
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 31
+Line       :  $con=mysqli_query($con,"update tbladmin set AdminPassword='$newhashedpass', updationDate='$currentTime' where AdminUserName='$adminid'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 32
+Line       : $msg="Password Changed Successfully !!";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 37
+Line       : $error="Old Password not match !!";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 49
+Line       :         <title>Newsportal | Add Category</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 56
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 64
+Line       : if(document.chngpwd.password.value=="")
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 66
+Line       : alert("Current Password Filed is Empty !!");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 67
+Line       : document.chngpwd.password.focus();
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 70
+Line       : else if(document.chngpwd.newpassword.value=="")
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 72
+Line       : alert("New Password Filed is Empty !!");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 73
+Line       : document.chngpwd.newpassword.focus();
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 76
+Line       : else if(document.chngpwd.confirmpassword.value=="")
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 78
+Line       : alert("Confirm Password Filed is Empty !!");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 79
+Line       : document.chngpwd.confirmpassword.focus();
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 82
+Line       : else if(document.chngpwd.newpassword.value!= document.chngpwd.confirmpassword.value)
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 84
+Line       : alert("Password and Confirm Password Field do not match  !!");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 85
+Line       : document.chngpwd.confirmpassword.focus();
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 98
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 110
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 118
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 119
+Line       :                                     <h4 class="page-title">Change Password</h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 122
+Line       :                                             <a href="#">Admin</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 126
+Line       :                                          Change Password
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 139
+Line       :                                     <h4 class="m-t-0 header-title"><b>Change Password </b></h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 149
+Line       : <strong>Well done!</strong> <?php echo htmlentities($msg);?>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 156
+Line       : <strong>Oh snap!</strong> <?php echo htmlentities($error);?></div>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 169
+Line       : <form class="form-horizontal" name="chngpwd" method="post" onSubmit="return valid();">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 172
+Line       : <label class="col-md-4 control-label">Current Password</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 174
+Line       : <input type="text" class="form-control" value="" name="password" required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 180
+Line       : <label class="col-md-4 control-label">New Password</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 182
+Line       : <input type="text" class="form-control" value="" name="newpassword" required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 188
+Line       : <label class="col-md-4 control-label">Confirm Password</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 190
+Line       : <input type="text" class="form-control" value="" name="confirmpassword" required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 198
+Line       : <button type="submit" class="btn btn-custom waves-effect waves-light btn-md" name="submit">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\change-password.php
+LineNumber : 199
+Line       :                                                     Submit
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\check_availability.php
+LineNumber : 4
+Line       : if(!empty($_POST["username"])) {
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\check_availability.php
+LineNumber : 5
+Line       : 	$uname= $_POST["username"];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\check_availability.php
+LineNumber : 6
+Line       : $query=mysqli_query($con,"select AdminuserName from tbladmin where AdminuserName='$uname'");		
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\check_availability.php
+LineNumber : 10
+Line       :  echo "<script>$('#submit').prop('disabled',true);</script>";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\check_availability.php
+LineNumber : 13
+Line       : echo "<script>$('#submit').prop('disabled',false);</script>";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 10
+Line       : if(isset($_POST['update']))
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 12
+Line       : $pagetype='contactus';
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 13
+Line       : $pagetitle=$_POST['pagetitle'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 14
+Line       : $pagedetails=$_POST['pagedescription'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 16
+Line       : $query=mysqli_query($con,"update tblpages set PageTitle='$pagetitle',Description='$pagedetails' where PageName='$pagetype' ");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 19
+Line       : $msg="About us  page successfully updated ";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 32
+Line       :         <meta name="description" content="A fully featured admin theme which can be used to build CRM, CMS, etc.">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 37
+Line       :         <!-- App title -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 38
+Line       :         <title>Newsportal | Contact us Page</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 55
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 66
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 80
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 88
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 89
+Line       :                                     <h4 class="page-title">Contact us Page  </h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 92
+Line       :                                             <a href="#">Pages</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 96
+Line       :                                          Contact us
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 110
+Line       : <strong>Well done!</strong> <?php echo htmlentities($msg);?>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 117
+Line       : <strong>Oh snap!</strong> <?php echo htmlentities($error);?></div>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 124
+Line       : $pagetype='contactus';
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 125
+Line       : $query=mysqli_query($con,"select PageTitle,Description from tblpages where PageName='$pagetype'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 135
+Line       :                                         <form name="aboutus" method="post">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 137
+Line       : <label for="exampleInputEmail1">Page Title</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 138
+Line       : <input type="text" class="form-control" id="pagetitle" name="pagetitle" value="<?php echo htmlentities($row['PageTitle'])?>"  required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 150
+Line       : <h4 class="m-b-30 m-t-0 header-title"><b>Page Details</b></h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 151
+Line       : <textarea class="summernote" name="pagedescription"  required><?php echo htmlentities($row['Description'])?></textarea>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 157
+Line       : <button type="submit" name="update" class="btn btn-success waves-effect waves-light">Update and Post</button>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 209
+Line       :         <!-- page specific js -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\contactus.php
+LineNumber : 210
+Line       :         <script src="assets/pages/jquery.blog-add.init.js"></script>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 16
+Line       :         <meta name="description" content="A fully featured admin theme which can be used to build CRM, CMS, etc.">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 18
+Line       :         <!-- App title -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 19
+Line       :         <title>News Portal | Dashboard</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 27
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 38
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 46
+Line       :                     <a href="index.html" class="logo"><span>NP<span>Admin</span></span><i class="mdi mdi-layers"></i></a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 73
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 79
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 80
+Line       :                                     <h4 class="page-title">Dashboard</h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 86
+Line       :                                             <a href="#">Admin</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 89
+Line       :                                             Dashboard
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 104
+Line       :                                         <p class="m-0 text-uppercase font-600 font-secondary text-overflow" title="Statistics">Categorias</p>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 105
+Line       : <?php $query=mysqli_query($con,"select * from tblcategory where Is_Active=1");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 119
+Line       :                                         <p class="m-0 text-uppercase font-600 font-secondary text-overflow" title="User This Month">Listed Subcategories</p>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 120
+Line       : <?php $query=mysqli_query($con,"select * from tblsubcategory where Is_Active=1");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 130
+Line       :      <a href="manage-posts.php">                       
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 135
+Line       :                                         <p class="m-0 text-uppercase font-600 font-secondary text-overflow" title="User This Month">Live News</p>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 136
+Line       : <?php $query=mysqli_query($con,"select * from tblposts where Is_Active=1");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 137
+Line       : $countposts=mysqli_num_rows($query);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 139
+Line       :                                         <h2><?php echo htmlentities($countposts);?> <small></small></h2>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 152
+Line       :       <a href="trash-posts.php"> <div class="col-lg-4 col-md-4 col-sm-6">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 156
+Line       :                                         <p class="m-0 text-uppercase font-600 font-secondary text-overflow" title="User This Month">Trash News</p>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 157
+Line       : <?php $query=mysqli_query($con,"select * from tblposts where Is_Active=0");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 158
+Line       : $countposts=mysqli_num_rows($query);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 160
+Line       :                                         <h2><?php echo htmlentities($countposts);?> <small></small></h2>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 209
+Line       :                             <h5 class="m-0">Auto Updates</h5>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 258
+Line       :         <!-- Dashboard init -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\dashboard.php
+LineNumber : 259
+Line       :         <script src="assets/pages/jquery.dashboard.js"></script>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 10
+Line       : if(isset($_POST['submit']))
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 13
+Line       : $category=$_POST['category'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 14
+Line       : $description=$_POST['description'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 15
+Line       : $query=mysqli_query($con,"Update  tblcategory set CategoryName='$category',Description='$description' where id='$catid'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 18
+Line       : $msg="Category Updated successfully ";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 33
+Line       :         <title>Newsportal | Add Category</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 40
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 51
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 63
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 71
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 72
+Line       :                                     <h4 class="page-title">Edit Category</h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 75
+Line       :                                             <a href="#">Admin</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 78
+Line       :                                             <a href="#">Category </a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 81
+Line       :                                             Edit Category
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 94
+Line       :                                     <h4 class="m-t-0 header-title"><b>Edit Category </b></h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 104
+Line       : <strong>Well done!</strong> <?php echo htmlentities($msg);?>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 111
+Line       : <strong>Oh snap!</strong> <?php echo htmlentities($error);?></div>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 120
+Line       : $query=mysqli_query($con,"Select id,CategoryName,Description,PostingDate,UpdationDate from  tblcategory where Is_Active=1 and id='$catid'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 130
+Line       :                         					<form class="form-horizontal" name="category" method="post">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 132
+Line       : 	                                                <label class="col-md-2 control-label">Category</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 134
+Line       : 	                                                    <input type="text" class="form-control" value="<?php echo htmlentities($row['CategoryName']);?>" name="category" required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 139
+Line       : 	                                                <label class="col-md-2 control-label">Category Description</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 141
+Line       :  <textarea class="form-control" rows="5" name="description" required><?php echo htmlentities($row['Description']);?></textarea>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 149
+Line       :                                                 <button type="submit" class="btn btn-custom waves-effect waves-light btn-md" name="submit">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-category.php
+LineNumber : 150
+Line       :                                                     Update
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 10
+Line       : if(isset($_POST['update']))
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 12
+Line       : $posttitle=$_POST['posttitle'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 13
+Line       : $catid=$_POST['category'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 14
+Line       : $subcatid=$_POST['subcategory'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 15
+Line       : $postdetails=$_POST['postdescription'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 17
+Line       : $arr = explode(" ",$posttitle);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 20
+Line       : $postid=intval($_GET['pid']);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 21
+Line       : $query=mysqli_query($con,"update tblposts set PostTitle='$posttitle',CategoryId='$catid',SubCategoryId='$subcatid',PostDetails='$postdetails',PostUrl='$url',Is_Active='$status',lastUpdatedBy='$lastuptdby' where id='$postid'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 24
+Line       : $msg="Post updated ";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 37
+Line       :         <meta name="description" content="A fully featured admin theme which can be used to build CRM, CMS, etc.">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 42
+Line       :         <!-- App title -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 43
+Line       :         <title>Newsportal | Add Post</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 60
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 68
+Line       :   type: "POST",
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 69
+Line       :   url: "get_subcategory.php",
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 72
+Line       :     $("#subcategory").html(data);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 82
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 96
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 104
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 105
+Line       :                                     <h4 class="page-title">Edit Post </h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 108
+Line       :                                             <a href="#">Admin</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 111
+Line       :                                             <a href="#"> Posts </a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 114
+Line       :                                             Add Post
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 128
+Line       : <strong>Well done!</strong> <?php echo htmlentities($msg);?>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 135
+Line       : <strong>Oh snap!</strong> <?php echo htmlentities($error);?></div>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 143
+Line       : $postid=intval($_GET['pid']);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 144
+Line       : $query=mysqli_query($con,"select tblposts.id as postid,tblposts.PostImage,tblposts.PostTitle as title,tblposts.PostDetails,tblcategory.CategoryName as category,tblcategory.id as catid,tblsubcategory.SubCategoryId as subcatid,tblsubcategory.Subcategory as subcategory from tblposts left 
+             join tblcategory on tblcategory.id=tblposts.CategoryId left join tblsubcategory on tblsubcategory.SubCategoryId=tblposts.SubCategoryId where tblposts.id='$postid' and tblposts.Is_Active=1 ");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 152
+Line       :                                         <form name="addpost" method="post">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 154
+Line       : <label for="exampleInputEmail1">Post Title</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 155
+Line       : <input type="text" class="form-control" id="posttitle" value="<?php echo htmlentities($row['title']);?>" name="posttitle" placeholder="Enter title" required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 161
+Line       : <label for="exampleInputEmail1">Category</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 162
+Line       : <select class="form-control" name="category" id="category" onChange="getSubCat(this.value);" required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 163
+Line       : <option value="<?php echo htmlentities($row['catid']);?>"><?php echo htmlentities($row['category']);?></option>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 166
+Line       : $ret=mysqli_query($con,"select id,CategoryName from  tblcategory where Is_Active=1");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 170
+Line       : <option value="<?php echo htmlentities($result['id']);?>"><?php echo htmlentities($result['CategoryName']);?></option>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 177
+Line       : <label for="exampleInputEmail1">Sub Category</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 178
+Line       : <select class="form-control" name="subcategory" id="subcategory" required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 179
+Line       : <option value="<?php echo htmlentities($row['subcatid']);?>"><?php echo htmlentities($row['subcategory']);?></option>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 187
+Line       : <h4 class="m-b-30 m-t-0 header-title"><b>Post Details</b></h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 188
+Line       : <textarea class="summernote" name="postdescription" required><?php echo htmlentities($row['PostDetails']);?></textarea>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 196
+Line       : <h4 class="m-b-30 m-t-0 header-title"><b>Post Image</b></h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 197
+Line       : <img src="postimages/<?php echo htmlentities($row['PostImage']);?>" width="300"/>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 199
+Line       : <a href="change-image.php?pid=<?php echo htmlentities($row['postid']);?>">Update Image</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 206
+Line       : <button type="submit" name="update" class="btn btn-success waves-effect waves-light">Update </button>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 257
+Line       :         <!-- page specific js -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-post.php
+LineNumber : 258
+Line       :         <script src="assets/pages/jquery.blog-add.init.js"></script>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 10
+Line       : if(isset($_POST['submit']))
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 13
+Line       : $email=$_POST['emailid'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 14
+Line       : $query=mysqli_query($con,"Update  tbladmin set AdminEmailId='$email'  where userType=0 && id='$aid'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 17
+Line       : echo "<script>alert('Sub-admin details updated.');</script>";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 32
+Line       :         <title>Newsportal |Edit Subadmin</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 39
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 50
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 62
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 70
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 71
+Line       :                                     <h4 class="page-title">Edit Subadmin</h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 74
+Line       :                                             <a href="#">Admin</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 77
+Line       :                                             <a href="#">Subadmin </a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 80
+Line       :                                             Edit Subadmin
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 93
+Line       :                                     <h4 class="m-t-0 header-title"><b>Edit Subadmin </b></h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 103
+Line       : <strong>Well done!</strong> <?php echo htmlentities($msg);?>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 110
+Line       : <strong>Oh snap!</strong> <?php echo htmlentities($error);?></div>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 119
+Line       : $query=mysqli_query($con,"Select * from  tbladmin where userType=0 && id='$aid'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 130
+Line       :                         		<form class="form-horizontal" name="suadmin" method="post">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 134
+Line       : 	                                       <input type="text" class="form-control" value="<?php echo htmlentities($row['AdminUserName']);?>" name="adminusernmae" readonly>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 141
+Line       :             <input type="text" class="form-control" value="<?php echo htmlentities($row['AdminEmailId']);?>" name="emailid" required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 163
+Line       :                                                 <button type="submit" class="btn btn-custom waves-effect waves-light btn-md" name="submit">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subadmin.php
+LineNumber : 164
+Line       :                                                     Update
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 10
+Line       : if(isset($_POST['sucatdescription']))
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 13
+Line       : $categoryid=$_POST['category'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 14
+Line       : $subcatname=$_POST['subcategory'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 15
+Line       : $subcatdescription=$_POST['sucatdescription'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 16
+Line       : $query=mysqli_query($con,"update tblsubcategory set CategoryId='$categoryid',Subcategory='$subcatname',SubCatDescription='$subcatdescription' where SubCategoryId='$subcatid'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 19
+Line       : $msg="Sub-Category created ";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 34
+Line       :         <title>Newsportal | Edit Sub Category</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 41
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 52
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 64
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 72
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 73
+Line       :                                     <h4 class="page-title">Add Sub-Category</h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 76
+Line       :                                             <a href="#">Admin</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 79
+Line       :                                             <a href="#">Category </a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 82
+Line       :                                             Add Sub-Category
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 95
+Line       :                                     <h4 class="m-t-0 header-title"><b>Add Sub-Category </b></h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 105
+Line       : <strong>Well done!</strong> <?php echo htmlentities($msg);?>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 112
+Line       : <strong>Oh snap!</strong> <?php echo htmlentities($error);?></div>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 120
+Line       : //fetching Category details
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 122
+Line       : $query=mysqli_query($con,"Select tblcategory.CategoryName as catname,tblcategory.id as catid,tblsubcategory.Subcategory as subcatname,tblsubcategory.SubCatDescription as SubCatDescription,tblsubcategory.PostingDate as subcatpostingdate,tblsubcategory.UpdationDate as 
+             subcatupdationdate,tblsubcategory.SubCategoryId as subcatid from tblsubcategory join tblcategory on tblsubcategory.CategoryId=tblcategory.id where tblsubcategory.Is_Active=1 and  SubCategoryId='$subcatid'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 133
+Line       :                         					<form class="form-horizontal" name="category" method="post">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 135
+Line       : 	                                                <label class="col-md-2 control-label">Category</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 137
+Line       : 	                                                  <select class="form-control" name="category" required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 141
+Line       : $ret=mysqli_query($con,"select id,CategoryName from  tblcategory where Is_Active=1");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 145
+Line       : <option value="<?php echo htmlentities($result['id']);?>"><?php echo htmlentities($result['CategoryName']);?></option>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 156
+Line       :                                                     <label class="col-md-2 control-label">Sub-Category</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 158
+Line       :                                                         <input type="text" class="form-control" value="<?php echo htmlentities($row['subcatname']);?>" name="subcategory" required>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 168
+Line       : 	                                                <label class="col-md-2 control-label">Sub-Category Description</label>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 170
+Line       : 	                                   <textarea class="form-control" rows="5" name="sucatdescription" required><?php echo htmlentities($row['SubCatDescription']);?></textarea>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 180
+Line       :                                                 <button type="submit" class="btn btn-custom waves-effect waves-light btn-md" name="submitsubcat">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\edit-subcategory.php
+LineNumber : 181
+Line       :                                                     Submit
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 6
+Line       : if(isset($_POST['submit']))
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 8
+Line       :     $username=$_POST['username'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 9
+Line       :     $email=$_POST['email'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 10
+Line       : $password=md5($_POST['newpassword']);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 11
+Line       :         $query=mysqli_query($con,"select id from tbladmin where  AdminEmailId='$email' and AdminUserName='$username' ");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 15
+Line       :       $query1=mysqli_query($con,"update tbladmin set AdminPassword='$password'  where  AdminEmailId='$email' && AdminUserName='$username' ");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 18
+Line       : echo "<script>alert('Password successfully changed');</script>";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 37
+Line       :         <meta name="description" content="News Portal.">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 41
+Line       :         <!-- App title -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 42
+Line       :         <title>News Portal | Forgot Password</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 49
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 57
+Line       : if(document.changepassword.newpassword.value!=document.changepassword.confirmpassword.value)
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 59
+Line       : alert('New Password and Confirm Password field does not match');
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 60
+Line       : document.changepassword.confirmpassword.focus();
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 78
+Line       :                         <div class="wrapper-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 80
+Line       :                             <div class="m-t-40 account-pages">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 90
+Line       :                                     <form class="form-horizontal" method="post">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 104
+Line       :                                                <input type="password" class="form-control" id="userpassword" name="confirmpassword" placeholder="Confirm Password">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 109
+Line       :                                                <input type="password" class="form-control" id="userpassword" name="newpassword" placeholder="New Password">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\forgot-password.php
+LineNumber : 116
+Line       :                                                 <button class="btn w-md btn-bordered btn-danger waves-effect waves-light" type="submit" name="submit">Reset</button>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\get_subcategory.php
+LineNumber : 3
+Line       : if(!empty($_POST["catid"])) 
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\get_subcategory.php
+LineNumber : 5
+Line       :  $id=intval($_POST['catid']);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\get_subcategory.php
+LineNumber : 6
+Line       : $query=mysqli_query($con,"SELECT * FROM tblsubcategory WHERE CategoryId=$id and Is_Active=1");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\get_subcategory.php
+LineNumber : 8
+Line       : <option value="">Select Subcategory</option>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\get_subcategory.php
+LineNumber : 13
+Line       :   <option value="<?php echo htmlentities($row['SubCategoryId']); ?>"><?php echo htmlentities($row['Subcategory']); ?></option>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 6
+Line       : if(isset($_POST['login']))
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 9
+Line       :     // Getting username/ email and password
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 10
+Line       :      $uname=$_POST['username'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 11
+Line       :     $password=md5($_POST['password']);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 12
+Line       :     // Fetch data from database on the basis of username/email and password
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 13
+Line       : $sql =mysqli_query($con,"SELECT AdminUserName,AdminEmailId,AdminPassword,userType FROM tbladmin WHERE (AdminUserName='$uname' && AdminPassword='$password')");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 18
+Line       : $_SESSION['login']=$_POST['username'];
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 20
+Line       :     echo "<script type='text/javascript'> document.location = 'dashboard.php'; </script>";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 33
+Line       :         <meta name="description" content="News Portal.">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 37
+Line       :         <!-- App title -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 38
+Line       :         <title>News Portal | Admin Panel</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 45
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 62
+Line       :                         <div class="wrapper-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 64
+Line       :                             <div class="m-t-40 account-pages">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 74
+Line       :                                     <form class="form-horizontal" method="post">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 81
+Line       : <a href="forgot-password.php"><i class="mdi mdi-lock"></i> Forgot your password?</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 85
+Line       :                                                 <input class="form-control" type="password" name="password" required="" placeholder="Password" autocomplete="off">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\index.php
+LineNumber : 93
+Line       :                                                 <button class="btn w-md btn-bordered btn-danger waves-effect waves-light" type="submit" name="login">Log In</button>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 10
+Line       : if($_GET['action']=='del' && $_GET['rid'])
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 13
+Line       : 	$query=mysqli_query($con,"update tblcategory set Is_Active='0' where id='$id'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 14
+Line       : 	$msg="Category deleted ";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 16
+Line       : // Code for restore
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 20
+Line       : 	$query=mysqli_query($con,"update tblcategory set Is_Active='1' where id='$id'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 21
+Line       : 	$msg="Category restored successfully";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 25
+Line       : if($_GET['action']=='parmdel' && $_GET['rid'])
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 28
+Line       : 	$query=mysqli_query($con,"delete from  tblcategory  where id='$id'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 29
+Line       : 	$delmsg="Category deleted forever";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 37
+Line       :         <title> | Gerenciar categorias</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 42
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 53
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 68
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 76
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 77
+Line       :                                     <h4 class="page-title">Gerenciar categorias</h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 80
+Line       :                                             <a href="#">Administrador</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 124
+Line       : <a href="add-category.php">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 134
+Line       :                                                                 <th> Category</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 135
+Line       :                                                                 <th>Description</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 137
+Line       :                                                                 <th>Posting Date</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 139
+Line       :                                                                 <th>Action</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 144
+Line       : $query=mysqli_query($con,"Select id,CategoryName,Description,PostingDate,UpdationDate from  tblcategory where Is_Active=1");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 152
+Line       : <td><?php echo htmlentities($row['CategoryName']);?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 153
+Line       : <td><?php echo htmlentities($row['Description']);?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 154
+Line       : <td><?php echo htmlentities($row['PostingDate']);?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 156
+Line       : <td><a href="edit-category.php?cid=<?php echo htmlentities($row['id']);?>"><i class="fa fa-pencil" style="color: #29b6f6;"></i></a> 
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 157
+Line       : 	&nbsp;<a href="manage-categories.php?rid=<?php echo htmlentities($row['id']);?>&&action=del"> <i class="fa fa-trash-o" style="color: #f05050"></i></a> </td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 194
+Line       :                                                                 <th> Category</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 195
+Line       :                                                                 <th>Description</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 197
+Line       :                                                                 <th>Posting Date</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 199
+Line       :                                                                 <th>Action</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 204
+Line       : $query=mysqli_query($con,"Select id,CategoryName,Description,PostingDate,UpdationDate from  tblcategory where Is_Active=0");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 212
+Line       : <td><?php echo htmlentities($row['CategoryName']);?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 213
+Line       : <td><?php echo htmlentities($row['Description']);?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 214
+Line       : <td><?php echo htmlentities($row['PostingDate']);?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 216
+Line       : <td><a href="manage-categories.php?resid=<?php echo htmlentities($row['id']);?>"><i class="ion-arrow-return-right" title="Restaurar esta categoria"></i></a> 
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-categories.php
+LineNumber : 217
+Line       : 	&nbsp;<a href="manage-categories.php?rid=<?php echo htmlentities($row['id']);?>&&action=parmdel" title="Excluir permanentemente"> <i class="fa fa-trash-o" style="color: #f05050"></i> </td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 13
+Line       : 	$query=mysqli_query($con,"update tblcomments set status='0' where id='$id'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 14
+Line       : 	$msg="Comment unapprove ";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 16
+Line       : // Code for restore
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 20
+Line       : 	$query=mysqli_query($con,"update tblcomments set status='1' where id='$id'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 21
+Line       : 	$msg="Comment approved";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 25
+Line       : if($_GET['action']=='del' && $_GET['rid'])
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 28
+Line       : 	$query=mysqli_query($con,"delete from  tblcomments  where id='$id'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 29
+Line       : 	$delmsg="Comment deleted forever";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 37
+Line       :         <title> | Manage Cooments</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 42
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 53
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 68
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 76
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 77
+Line       :                                     <h4 class="page-title">Manage Approved Comments</h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 80
+Line       :                                             <a href="#">Admin</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 83
+Line       :                                             <a href="#">Comments </a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 86
+Line       :                                           Approved Comments
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 101
+Line       : <strong>Well done!</strong> <?php echo htmlentities($msg);?>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 107
+Line       : <strong>Oh snap!</strong> <?php echo htmlentities($delmsg);?></div>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 131
+Line       :                                                                 <th width="300">Comment</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 133
+Line       :                                                                 <th>Post / News</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 134
+Line       :                                                                 <th>Posting Date</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 135
+Line       :                                                                 <th>Action</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 140
+Line       : $query=mysqli_query($con,"Select tblcomments.id,  tblcomments.name,tblcomments.email,tblcomments.postingDate,tblcomments.comment,tblposts.id as postid,tblposts.PostTitle from  tblcomments join tblposts on tblposts.id=tblcomments.postId where tblcomments.status=1");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 150
+Line       : <td><?php echo htmlentities($row['comment']);?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 160
+Line       : <td><a href="edit-post.php?pid=<?php echo htmlentities($row['postid']);?>"><?php echo htmlentities($row['PostTitle']);?></a> </td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 161
+Line       : <td><?php echo htmlentities($row['postingDate']);?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 164
+Line       :     <a href="manage-comments.php?disid=<?php echo htmlentities($row['id']);?>" title="Disapprove this comment"><i class="ion-arrow-return-right" style="color: #29b6f6;"></i></a> 
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 166
+Line       :   <a href="manage-comments.php?appid=<?php echo htmlentities($row['id']);?>" title="Approve this comment"><i class="ion-arrow-return-right" style="color: #29b6f6;"></i></a> 
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-comments.php
+LineNumber : 169
+Line       : 	&nbsp;<a href="manage-comments.php?rid=<?php echo htmlentities($row['id']);?>&&action=del"> <i class="fa fa-trash-o" style="color: #f05050"></i></a> </td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 11
+Line       : if($_GET['action']='del')
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 13
+Line       : $postid=intval($_GET['pid']);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 14
+Line       : $query=mysqli_query($con,"update tblposts set Is_Active=0 where id='$postid'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 17
+Line       : $msg="Post deleted ";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 30
+Line       :         <meta name="description" content="A fully featured admin theme which can be used to build CRM, CMS, etc.">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 35
+Line       :         <!-- App title -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 36
+Line       :         <title>Newsportal | Manage Posts</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 49
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 55
+Line       :         <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 68
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 81
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 89
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 90
+Line       :                                     <h4 class="page-title">Manage Posts </h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 93
+Line       :                                             <a href="#">Admin</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 96
+Line       :                                             <a href="#">Posts</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 99
+Line       :                                             Manage Post  
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 121
+Line       : <th>Title</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 122
+Line       : <th>Category</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 123
+Line       : <th>Subcategory</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 124
+Line       : <th>Action</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 130
+Line       : $query=mysqli_query($con,"select tblposts.id as postid,tblposts.PostTitle as title,tblcategory.CategoryName as category,tblsubcategory.Subcategory as subcategory from tblposts left join tblcategory on tblcategory.id=tblposts.CategoryId left join tblsubcategory on 
+             tblsubcategory.SubCategoryId=tblposts.SubCategoryId where tblposts.Is_Active=1 ");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 145
+Line       : <td><b><?php echo htmlentities($row['title']);?></b></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 146
+Line       : <td><?php echo htmlentities($row['category'])?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 147
+Line       : <td><?php echo htmlentities($row['subcategory'])?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 149
+Line       : <td><a href="edit-post.php?pid=<?php echo htmlentities($row['postid']);?>"><i class="fa fa-pencil" style="color: #29b6f6;"></i></a> 
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 150
+Line       :     &nbsp;<a href="manage-posts.php?pid=<?php echo htmlentities($row['postid']);?>&&action=del" onclick="return confirm('Do you reaaly want to delete ?')"> <i class="fa fa-trash-o" style="color: #f05050"></i></a> </td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 205
+Line       :         <!-- Load page level scripts-->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 212
+Line       :         <!-- Dashboard Init js -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-posts.php
+LineNumber : 213
+Line       : 		<script src="assets/pages/jquery.blog-dashboard.js"></script>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 12
+Line       : if($_GET['action']=='del' && $_GET['rid'])
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 15
+Line       : 	$query=mysqli_query($con,"delete from  tbladmin  where id='$id' && userType=0");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 16
+Line       : echo "<script>alert('Sub-admin details deleted.');</script>";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 17
+Line       : echo "<script type='text/javascript'> document.location = 'manage-subadmins.php'; </script>";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 25
+Line       :         <title> | Manage Subadmins</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 30
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 41
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 56
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 64
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 65
+Line       :                                     <h4 class="page-title">Manage Sub-admins</h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 69
+Line       :                                             <a href="#">Sub-admins </a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 72
+Line       :                                            Manage Sub-admins
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 95
+Line       : <a href="aadd-subadmins.php">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 96
+Line       : <button id="addToTable" class="btn btn-success waves-effect waves-light">Add <i class="mdi mdi-plus-circle-outline" ></i></button>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 108
+Line       :                                                                 <th>Posting Date</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 110
+Line       :                                                                 <th>Action</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 115
+Line       : $query=mysqli_query($con,"Select * from  tbladmin where userType=0");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 123
+Line       : <td><?php echo htmlentities($row['AdminUserName']);?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 124
+Line       : <td><?php echo htmlentities($row['AdminEmailId']);?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 127
+Line       : <td><a href="edit-subadmin.php?said=<?php echo htmlentities($row['id']);?>"><i class="fa fa-pencil" style="color: #29b6f6;"></i></a> 
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subadmins.php
+LineNumber : 128
+Line       : 	&nbsp;<a href="manage-subadmins.php?rid=<?php echo htmlentities($row['id']);?>&&action=del"> <i class="fa fa-trash-o" style="color: #f05050"></i></a> </td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 10
+Line       : if($_GET['action']=='del' && $_GET['scid'])
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 13
+Line       : 	$query=mysqli_query($con,"update  tblsubcategory set Is_Active='0' where SubCategoryId='$id'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 14
+Line       : 	$msg="Category deleted ";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 16
+Line       : // Code for restore
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 20
+Line       : 	$query=mysqli_query($con,"update  tblsubcategory set Is_Active='1' where SubCategoryId='$id'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 21
+Line       : 	$msg="Category restored successfully";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 25
+Line       : if($_GET['action']=='perdel' && $_GET['scid'])
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 28
+Line       : 	$query=mysqli_query($con,"delete from   tblsubcategory  where SubCategoryId='$id'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 29
+Line       : 	$delmsg="Category deleted forever";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 37
+Line       :         <title> News | Manage SubCategories</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 42
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 53
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 68
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 76
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 77
+Line       :                                     <h4 class="page-title">Manage SubCategories</h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 80
+Line       :                                             <a href="#">Admin</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 83
+Line       :                                             <a href="#">SubCategory </a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 86
+Line       :                                            Manage SubCategories
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 101
+Line       : <strong>Well done!</strong> <?php echo htmlentities($msg);?>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 107
+Line       : <strong>Oh snap!</strong> <?php echo htmlentities($delmsg);?></div>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 124
+Line       : <a href="add-subcategory.php">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 125
+Line       : <button id="addToTable" class="btn btn-success waves-effect waves-light">Add <i class="mdi mdi-plus-circle-outline" ></i></button>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 134
+Line       :                                                                 <th> Category</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 135
+Line       :                                                                 <th>Sub Category</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 136
+Line       :                                                                 <th>Description</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 138
+Line       :                                                                 <th>Posting Date</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 140
+Line       :                                                                 <th>Action</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 145
+Line       : $query=mysqli_query($con,"Select tblcategory.CategoryName as catname,tblsubcategory.Subcategory as subcatname,tblsubcategory.SubCatDescription as SubCatDescription,tblsubcategory.PostingDate as subcatpostingdate,tblsubcategory.UpdationDate as 
+             subcatupdationdate,tblsubcategory.SubCategoryId as subcatid from tblsubcategory join tblcategory on tblsubcategory.CategoryId=tblcategory.id where tblsubcategory.Is_Active=1");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 167
+Line       : <td><?php echo htmlentities($row['SubCatDescription']);?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 168
+Line       : <td><?php echo htmlentities($row['subcatpostingdate']);?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 170
+Line       : <td><a href="edit-subcategory.php?scid=<?php echo htmlentities($row['subcatid']);?>"><i class="fa fa-pencil" style="color: #29b6f6;"></i></a> 
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 171
+Line       : 	&nbsp;<a href="manage-subcategories.php?scid=<?php echo htmlentities($row['subcatid']);?>&&action=del"> <i class="fa fa-trash-o" style="color: #f05050"></i></a> </td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 199
+Line       :  <h4><i class="fa fa-trash-o" ></i> Deleted SubCategories</h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 208
+Line       :                                                                 <th> Category</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 209
+Line       :                                                                 <th>Sub Category</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 210
+Line       :                                                                 <th>Description</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 212
+Line       :                                                                 <th>Posting Date</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 214
+Line       :                                                                 <th>Action</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 219
+Line       : $query=mysqli_query($con,"Select tblcategory.CategoryName as catname,tblsubcategory.Subcategory as subcatname,tblsubcategory.SubCatDescription as SubCatDescription,tblsubcategory.PostingDate as subcatpostingdate,tblsubcategory.UpdationDate as 
+             subcatupdationdate,tblsubcategory.SubCategoryId as subcatid from tblsubcategory join tblcategory on tblsubcategory.CategoryId=tblcategory.id where tblsubcategory.Is_Active=0");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 240
+Line       : <td><?php echo htmlentities($row['SubCatDescription']);?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 241
+Line       : <td><?php echo htmlentities($row['subcatpostingdate']);?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 243
+Line       : <td><a href="manage-subcategories.php?resid=<?php echo htmlentities($row['subcatid']);?>"><i class="ion-arrow-return-right" title="Restore this SubCategory"></i></a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\manage-subcategories.php
+LineNumber : 244
+Line       :     &nbsp;<a href="manage-subcategories.php?scid=<?php echo htmlentities($row['subcatid']);?>&&action=perdel"> <i class="fa fa-trash-o" style="color: #f05050"></i></a> </td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 11
+Line       : if($_GET['action']='restore')
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 13
+Line       : $postid=intval($_GET['pid']);
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 14
+Line       : $query=mysqli_query($con,"update tblposts set Is_Active=1 where id='$postid'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 17
+Line       : $msg="Post restored successfully ";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 29
+Line       :     $query=mysqli_query($con,"delete from  tblposts  where id='$id'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 30
+Line       :     $delmsg="Post deleted forever";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 40
+Line       :         <meta name="description" content="A fully featured admin theme which can be used to build CRM, CMS, etc.">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 45
+Line       :         <!-- App title -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 46
+Line       :         <title>Newsportal | Manage Posts</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 59
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 65
+Line       :         <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 78
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 91
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 99
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 100
+Line       :                                     <h4 class="page-title">Trashed Posts </h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 103
+Line       :                                             <a href="#">Admin</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 106
+Line       :                                             <a href="#">Posts</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 109
+Line       :                                           Trashed Posts 
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 126
+Line       : <strong>Oh snap!</strong> <?php echo htmlentities($delmsg);?></div>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 143
+Line       : <th>Title</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 144
+Line       : <th>Category</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 145
+Line       : <th>Subcategory</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 146
+Line       : <th>Action</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 152
+Line       : $query=mysqli_query($con,"select tblposts.id as postid,tblposts.PostTitle as title,tblcategory.CategoryName as category,tblsubcategory.Subcategory as subcategory from tblposts left join tblcategory on tblcategory.id=tblposts.CategoryId left join tblsubcategory on 
+             tblsubcategory.SubCategoryId=tblposts.SubCategoryId where tblposts.Is_Active=0");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 167
+Line       : <td><b><?php echo htmlentities($row['title']);?></b></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 168
+Line       : <td><?php echo htmlentities($row['category'])?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 169
+Line       : <td><?php echo htmlentities($row['subcategory'])?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 172
+Line       : <a href="trash-posts.php?pid=<?php echo htmlentities($row['postid']);?>&&action=restore" onclick="return confirm('Do you really want to restore ?')"> <i class="ion-arrow-return-right" title="Restore this Post"></i></a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 174
+Line       :     <a href="trash-posts.php?presid=<?php echo htmlentities($row['postid']);?>&&action=perdel" onclick="return confirm('Do you really want to delete ?')"><i class="fa fa-trash-o" style="color: #f05050" title="Permanently delete this post"></i></a> 
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 230
+Line       :         <!-- Load page level scripts-->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 237
+Line       :         <!-- Dashboard Init js -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\trash-posts.php
+LineNumber : 238
+Line       : 		<script src="assets/pages/jquery.blog-dashboard.js"></script>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 13
+Line       : 	$query=mysqli_query($con,"update tblcomments set status='0' where id='$id'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 14
+Line       : 	$msg="Comment unapprove ";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 16
+Line       : // Code for restore
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 20
+Line       : 	$query=mysqli_query($con,"update tblcomments set status='1' where id='$id'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 21
+Line       : 	$msg="Comment approved";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 25
+Line       : if($_GET['action']=='del' && $_GET['rid'])
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 28
+Line       : 	$query=mysqli_query($con,"delete from  tblcomments  where id='$id'");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 29
+Line       : 	$delmsg="Comment deleted forever";
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 37
+Line       :         <title> | Manage Categories</title>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 42
+Line       :         <link href="assets/css/pages.css" rel="stylesheet" type="text/css" />
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 53
+Line       :         <!-- Begin page -->
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 68
+Line       :             <div class="content-page">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 76
+Line       : 								<div class="page-title-box">
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 77
+Line       :                                     <h4 class="page-title">Manage Unapproved Comments</h4>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 80
+Line       :                                             <a href="#">Admin</a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 83
+Line       :                                             <a href="#">Comments </a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 86
+Line       :                                           Unapprove Comments
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 101
+Line       : <strong>Well done!</strong> <?php echo htmlentities($msg);?>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 107
+Line       : <strong>Oh snap!</strong> <?php echo htmlentities($delmsg);?></div>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 131
+Line       :                                                                 <th width="300">Comment</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 133
+Line       :                                                                 <th>Post / News</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 134
+Line       :                                                                 <th>Posting Date</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 135
+Line       :                                                                 <th>Action</th>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 140
+Line       : $query=mysqli_query($con,"Select tblcomments.id,  tblcomments.name,tblcomments.email,tblcomments.postingDate,tblcomments.comment,tblposts.id as postid,tblposts.PostTitle from  tblcomments join tblposts on tblposts.id=tblcomments.postId where tblcomments.status=0");
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 150
+Line       : <td><?php echo htmlentities($row['comment']);?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 160
+Line       : <td><a href="edit-post.php?pid=<?php echo htmlentities($row['postid']);?>"><?php echo htmlentities($row['PostTitle']);?></a> </td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 161
+Line       : <td><?php echo htmlentities($row['postingDate']);?></td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 164
+Line       :     <a href="unapprove-comment.php?disid=<?php echo htmlentities($row['id']);?>" title="Disapprove this comment"><i class="ion-arrow-return-right" style="color: #29b6f6;"></i></a> 
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 166
+Line       :   <a href="unapprove-comment.php?appid=<?php echo htmlentities($row['id']);?>" title="Approve this comment"><i class="ion-arrow-return-right" style="color: #29b6f6;"></i></a> 
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\unapprove-comment.php
+LineNumber : 169
+Line       : 	&nbsp;<a href="unapprove-comment.php?rid=<?php echo htmlentities($row['id']);?>&&action=del"> <i class="fa fa-trash-o" style="color: #f05050"></i></a> </td>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 7
+Line       :                         	<li class="menu-title">Navigation</li>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 10
+Line       :                                 <a href="dashboard.php" class="waves-effect"><i class="mdi mdi-view-dashboard"></i> <span> Dashboard </span> </a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 15
+Line       :                                 <a href="javascript:void(0);" class="waves-effect"><i class="mdi mdi-format-list-bulleted"></i> <span> Sub-admins </span> <span class="menu-arrow"></span></a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 17
+Line       :                                     <li><a href="add-subadmins.php">Add Sub-admin</a></li>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 18
+Line       :                                     <li><a href="manage-subadmins.php">Manage Sub-admin</a></li>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 26
+Line       :                                 <a href="javascript:void(0);" class="waves-effect"><i class="mdi mdi-format-list-bulleted"></i> <span> Category </span> <span class="menu-arrow"></span></a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 28
+Line       :                                 	<li><a href="add-category.php">Add Category</a></li>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 29
+Line       :                                     <li><a href="manage-categories.php">Manage Category</a></li>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 34
+Line       :                                 <a href="javascript:void(0);" class="waves-effect"><i class="mdi mdi-format-list-bulleted"></i> <span>Sub Category </span> <span class="menu-arrow"></span></a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 36
+Line       :                                     <li><a href="add-subcategory.php">Add Sub Category</a></li>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 37
+Line       :                                     <li><a href="manage-subcategories.php">Manage Sub Category</a></li>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 41
+Line       :                                 <a href="javascript:void(0);" class="waves-effect"><i class="mdi mdi-format-list-bulleted"></i> <span> Posts (News) </span> <span class="menu-arrow"></span></a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 43
+Line       :                                     <li><a href="add-post.php">Add Posts</a></li>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 44
+Line       :                                     <li><a href="manage-posts.php">Manage Posts</a></li>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 45
+Line       :                                      <li><a href="trash-posts.php">Trash Posts</a></li>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 51
+Line       :                                 <a href="javascript:void(0);" class="waves-effect"><i class="mdi mdi-format-list-bulleted"></i> <span> Pages </span> <span class="menu-arrow"></span></a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 53
+Line       :                                     <li><a href="aboutus.php">About us</a></li>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 54
+Line       :                                     <li><a href="contactus.php">Contact us</a></li>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 58
+Line       :                                 <a href="javascript:void(0);" class="waves-effect"><i class="mdi mdi-format-list-bulleted"></i> <span> Comments </span> <span class="menu-arrow"></span></a>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 60
+Line       :                                   <li><a href="unapprove-comment.php">Waiting for Approval </a></li>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\leftsidebar.php
+LineNumber : 61
+Line       :                                     <li><a href="manage-comments.php">Approved Comments</a></li>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\topheader.php
+LineNumber : 43
+Line       :                                         <h5>Hi, Admin</h5>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\topheader.php
+LineNumber : 46
+Line       :                                     <li><a href="change-password.php"><i class="ti-settings m-r-5"></i> Change Password</a></li>
+
+Path       : C:\xampp\htdocs\Portal\newsportal\admin\includes\topheader.php
+LineNumber : 48
+Line       :                                     <li><a href="logout.php"><i class="ti-power-off m-r-5"></i> Logout</a></li>
+
+
+
