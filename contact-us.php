@@ -36,9 +36,14 @@ while($row=mysqli_fetch_array($query))
 {
 
 ?>
-      <h1 class="mt-4 mb-3"><?php echo htmlentities($row['PageTitle'])?>
-  
-      </h1>
+      <!-- Page Header -->
+      <div class="row" style="margin-top: 2rem; margin-bottom: 1.5rem;">
+        <div class="col-12">
+          <div style="background: linear-gradient(135deg, #343a40, #23272b); border-radius: 12px; padding: 2rem 2.5rem; color: #fff; box-shadow: 0 4px 16px rgba(0,0,0,0.12);">
+            <h1 style="font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 0.3rem; color: #fff;"><?php echo htmlentities($row['PageTitle'])?></h1>
+          </div>
+        </div>
+      </div>
 
       <ol class="breadcrumb">
         <li class="breadcrumb-item">
@@ -51,8 +56,11 @@ while($row=mysqli_fetch_array($query))
       <div class="row">
 
         <div class="col-lg-12">
-
-          <p><?php echo $row['Description'];?></p>
+          <div class="card">
+            <div class="card-body" style="padding: 2rem;">
+              <p style="font-size: 1rem; line-height: 1.9;"><?php echo $row['Description'];?></p>
+            </div>
+          </div>
         </div>
       </div>
       <!-- /.row -->

@@ -14,7 +14,7 @@ include('includes/config.php');
     <meta name="description" content="">
     <meta name="author" content="">
 
-    <title>News Portal | Página Inicial</title>
+    <title>News Portal | P&aacute;gina Inicial</title>
 
     <!-- Bootstrap core CSS -->
     <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -32,9 +32,17 @@ include('includes/config.php');
     <!-- Page Content -->
     <div class="container">
 
+      <!-- Page Header -->
+      <div class="row" style="margin-top: 2rem; margin-bottom: 1.5rem;">
+        <div class="col-12">
+          <div style="background: linear-gradient(135deg, #343a40, #23272b); border-radius: 12px; padding: 2rem 2.5rem; color: #fff; box-shadow: 0 4px 16px rgba(0,0,0,0.12);">
+            <h1 style="font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 0.3rem; color: #fff;">&Uacute;ltimas Not&iacute;cias</h1>
+            <p style="margin: 0; opacity: 0.7; font-size: 0.95rem;">Fique por dentro das not&iacute;cias mais recentes</p>
+          </div>
+        </div>
+      </div>
 
-     
-      <div class="row" style="margin-top: 4%">
+      <div class="row">
 
         <!-- Blog Entries Column -->
         <div class="col-md-8">
@@ -61,18 +69,20 @@ while ($row=mysqli_fetch_array($query)) {
 ?>
 
           <div class="card mb-4">
- <img class="card-img-top" src="admin/postimages/<?php echo htmlentities($row['PostImage']);?>" alt="<?php echo htmlentities($row['posttitle']);?>">
+            <div style="overflow: hidden; border-radius: 12px 12px 0 0;">
+              <img class="card-img-top" src="admin/postimages/<?php echo htmlentities($row['PostImage']);?>" alt="<?php echo htmlentities($row['posttitle']);?>">
+            </div>
             <div class="card-body">
               <h2 class="card-title"><?php echo htmlentities($row['posttitle']);?></h2>
-                 <p><!--category-->
+                 <p style="margin-bottom: 1.2rem;">
  <a class="badge bg-secondary text-decoration-none link-light" href="category.php?catid=<?php echo htmlentities($row['cid'])?>" style="color:#fff"><?php echo htmlentities($row['category']);?></a>
-<!--Subcategory--->
   <a class="badge bg-secondary text-decoration-none link-light"  style="color:#fff"><?php echo htmlentities($row['subcategory']);?></a></p>
        
-              <a href="news-details.php?nid=<?php echo htmlentities($row['pid'])?>" class="btn btn-primary">Read More &rarr;</a>
+              <a href="news-details.php?nid=<?php echo htmlentities($row['pid'])?>" class="btn btn-primary">Ler Mais &rarr;</a>
             </div>
             <div class="card-footer text-muted">
-              Posted on <?php echo htmlentities($row['postingdate']);?>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right: 4px; vertical-align: -2px;"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              Publicado em <?php echo htmlentities($row['postingdate']);?>
            
             </div>
           </div>
@@ -85,14 +95,14 @@ while ($row=mysqli_fetch_array($query)) {
 
 
     <ul class="pagination justify-content-center mb-4">
-        <li class="page-item"><a href="?pageno=1"  class="page-link">First</a></li>
+        <li class="page-item"><a href="?pageno=1"  class="page-link">Primeira</a></li>
         <li class="<?php if($pageno <= 1){ echo 'disabled'; } ?> page-item">
-            <a href="<?php if($pageno <= 1){ echo '#'; } else { echo "?pageno=".($pageno - 1); } ?>" class="page-link">Prev</a>
+            <a href="<?php if($pageno <= 1){ echo '#'; } else { echo "?pageno=".($pageno - 1); } ?>" class="page-link">Anterior</a>
         </li>
         <li class="<?php if($pageno >= $total_pages){ echo 'disabled'; } ?> page-item">
-            <a href="<?php if($pageno >= $total_pages){ echo '#'; } else { echo "?pageno=".($pageno + 1); } ?> " class="page-link">Next</a>
+            <a href="<?php if($pageno >= $total_pages){ echo '#'; } else { echo "?pageno=".($pageno + 1); } ?> " class="page-link">Pr&oacute;xima</a>
         </li>
-        <li class="page-item"><a href="?pageno=<?php echo $total_pages; ?>" class="page-link">Last</a></li>
+        <li class="page-item"><a href="?pageno=<?php echo $total_pages; ?>" class="page-link">&Uacute;ltima</a></li>
     </ul>
 
         </div>
